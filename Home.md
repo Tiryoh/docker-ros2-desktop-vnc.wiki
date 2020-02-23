@@ -51,6 +51,11 @@ Build Log: https://github.com/Tiryoh/docker_ros2-desktop-vnc/actions?query=workf
 ## [`eloquent`](https://github.com/Tiryoh/docker_ros2-desktop-vnc/tree/master/eloquent/Dockerfile)
 
 <!-- add eloquent msg after this line -->
+* `dd8ab736be3d`
+    * uploaded on 2020-02-23T02:24+00:00
+        * https://github.com/Tiryoh/docker_ros2-desktop-vnc/runs/462608165
+    * snapshot
+        * [`eloquent-20200223T0224`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/eloquent-20200223T0224/images/sha256-dd8ab736be3db1fcde3c3747c2bc6b5f3cb1d231b235b934e182ee94457704d1)
 * `2e884450bbe0`
     * uploaded on 2020-02-20T17:30+00:00
         * https://github.com/Tiryoh/docker_ros2-desktop-vnc/runs/458338933
