@@ -1,0 +1,116 @@
+# Ubuntu LXDE + ROS 2 Eloquent Elusor
+
+Docker Hub: https://hub.docker.com/r/tiryoh/ros2-desktop-vnc/tags?page=1&name=eloquent
+
+Build Log
+* https://github.com/Tiryoh/docker_ros2-desktop-vnc/actions?query=workflow%3A%22Publish+to+Registry%22
+
+## [`eloquent`](https://github.com/Tiryoh/docker_ros2-desktop-vnc/tree/master/eloquent/Dockerfile)
+
+<!-- add eloquent msg after this line -->
+* `9689e7972992`
+    * uploaded on 2020-05-31T02:29+00:00
+        * https://github.com/Tiryoh/docker_ros2-desktop-vnc/runs/724100765
+    * snapshot
+        * [`eloquent-20200531T0228`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/eloquent-20200531T0228/images/sha256-9689e79729928ad556007400ff59a4813c884d9d517dc6abd753254e9369dc15)
+* `2ff3a5cdcb8f`
+    * uploaded on 2020-05-24T02:30+00:00
+        * https://github.com/Tiryoh/docker_ros2-desktop-vnc/runs/703025932
+    * snapshot
+        * [`eloquent-20200524T0230`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/eloquent-20200524T0230/images/sha256-2ff3a5cdcb8f4598e67dfae80796bbd26453377d5e4d4a6a56cf27bdb387b80b)
+* `413b786a1ee2`
+    * uploaded on 2020-05-17T07:24+00:00
+        * https://github.com/Tiryoh/docker_ros2-desktop-vnc/runs/682264960
+    * snapshot
+        * [`eloquent-20200517T0724`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/eloquent-20200517T0724/images/sha256-413b786a1ee2b5cd091c12805b5288d3a7d6b7ef4b70b7b15dd1ab0297ad8712)
+* `f376aa52f425`
+    * uploaded on 2020-05-10T02:22+00:00
+        * https://github.com/Tiryoh/docker_ros2-desktop-vnc/runs/660006731
+    * snapshot
+        * [`eloquent-20200510T0222`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/eloquent-20200510T0222/images/sha256-f376aa52f4255545831952778d53c41837eedd4daa5909c3fd094dad1bda06f3)
+* `013aea081836`
+    * uploaded on 2020-05-03T02:23+00:00
+        * https://github.com/Tiryoh/docker_ros2-desktop-vnc/runs/639760006
+    * snapshot
+        * [`eloquent-20200503T0223`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/eloquent-20200503T0223/images/sha256-013aea081836446a111aac2381da15bc06671263a1735f9d86961c530b82e90a)
+* `215e4ddeb45c`
+    * uploaded on 2020-04-26T02:26+00:00
+        * https://github.com/Tiryoh/docker_ros2-desktop-vnc/runs/618940235
+    * snapshot
+        * [`eloquent-20200426T0226`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/eloquent-20200426T0226/images/sha256-215e4ddeb45cfd2d4aed93e769181f782e53d9d5e44306b02ba57756135a7e05)
+* `e5051abaeddb`
+    * uploaded on 2020-04-19T02:31+00:00
+        * https://github.com/Tiryoh/docker_ros2-desktop-vnc/runs/598756494
+    * snapshot
+        * [`eloquent-20200419T0231`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/eloquent-20200419T0231/images/sha256-e5051abaeddb6195711e8f89b3934b54ec90e627672896550e47acea09782901)
+* `b2cb77902f3b`
+    * uploaded on 2020-04-12T02:25+00:00
+        * https://github.com/Tiryoh/docker_ros2-desktop-vnc/runs/579976990
+    * snapshot
+        * [`eloquent-20200412T0225`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/eloquent-20200412T0225/images/sha256-b2cb77902f3bcbd1ff9c1166c4310f25cd4f3063af1fdcb0acc42d8f4d3833d5)
+* `0a6bbab45fb1`
+    * uploaded on 2020-04-05T02:24+00:00
+        * https://github.com/Tiryoh/docker_ros2-desktop-vnc/runs/561339186
+    * snapshot
+        * [`eloquent-20200405T0224`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/eloquent-20200405T0224/images/sha256-0a6bbab45fb1be1ad26317f63b1b3cd290eeec1fbb49bad0c842539e3c5ab9a2)
+* `9acb3d0ee389`
+    * uploaded on 2020-03-29T02:38+00:00
+        * https://github.com/Tiryoh/docker_ros2-desktop-vnc/runs/542592391
+    * snapshot
+        * [`eloquent-20200329T0238`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/eloquent-20200329T0238/images/sha256-9acb3d0ee389df5c900e4e029b1112e1201fdae33d43c8a04aae7c98e1cf3f5a)
+* `46461f393d9d`
+    * uploaded on 2020-03-15T02:30+00:00
+        * https://github.com/Tiryoh/docker_ros2-desktop-vnc/runs/508554809
+    * snapshot
+        * [`eloquent-20200315T0229`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/eloquent-20200315T0229/images/sha256-46461f393d9d7e982528de10a9eaa7748dc3af844848e029309c85e0c725114f)
+* `61bd6e0333ed`
+    * uploaded on 2020-03-08T02:29+00:00
+        * https://github.com/Tiryoh/docker_ros2-desktop-vnc/runs/492878610
+    * snapshot
+        * [`eloquent-20200308T0229`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/eloquent-20200308T0229/images/sha256-61bd6e0333edcaa2c82164fa6f3fcc97d256332ae1973c91eae2f1d948af7c88)
+* `c65995269ac8`
+    * uploaded on 2020-03-01T02:22+00:00
+        * https://github.com/Tiryoh/docker_ros2-desktop-vnc/runs/477362717
+    * snapshot
+        * [`eloquent-20200301T0222`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/eloquent-20200301T0222/images/sha256-c65995269ac8019f5d5a7afa852f722c4de0b429f710bea15c412ce53c731450)
+* `dd8ab736be3d`
+    * uploaded on 2020-02-23T02:24+00:00
+        * https://github.com/Tiryoh/docker_ros2-desktop-vnc/runs/462608165
+    * snapshot
+        * [`eloquent-20200223T0224`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/eloquent-20200223T0224/images/sha256-dd8ab736be3db1fcde3c3747c2bc6b5f3cb1d231b235b934e182ee94457704d1)
+* `2e884450bbe0`
+    * uploaded on 2020-02-20T17:30+00:00
+        * https://github.com/Tiryoh/docker_ros2-desktop-vnc/runs/458338933
+    * snapshot
+        * [`eloquent-20200220T1729`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/eloquent-20200220T1729/images/sha256-2e884450bbe09336f0939b9dd464cc3e19e4d1056db36d3b3742060c92638f7a)
+* [`48c4dcc6d817`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/eloquent/images/sha256-48c4dcc6d817fcc47d4c9e5bc517c966140e32d3ef7adfc236a265050b68a697)
+    * uploaded on 2020-02-16T02:20+00:00
+        * https://github.com/Tiryoh/docker_ros2-desktop-vnc/commit/a62edc10c869a0b43e113fced701262ccf91d74e/checks
+    * snapshot
+        * [`eloquent-20200216T0220`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/eloquent-20200216T0220/images/sha256-48c4dcc6d817fcc47d4c9e5bc517c966140e32d3ef7adfc236a265050b68a697)
+* [`65b1085cf666`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/eloquent/images/sha256-65b1085cf6662eee95115b8a0a211deb724c0e1dcb35a640b22c51293eb57baf)
+    * uploaded on 2020-02-09T02:25+00:00
+        * https://github.com/Tiryoh/docker_ros2-desktop-vnc/commit/a62edc10c869a0b43e113fced701262ccf91d74e/checks
+    * snapshot
+        * [`eloquent-20200209T0225`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/eloquent-20200209T0225/images/sha256-65b1085cf6662eee95115b8a0a211deb724c0e1dcb35a640b22c51293eb57baf)
+* [`b344d6f6dd6f`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/eloquent/images/sha256-b344d6f6dd6f6cf251701a08f0b0e39b90bb5ba7747ba3d4b46ff12dccb63d2f)
+    * uploaded on 2020-02-02T07:56+00:00
+        * https://github.com/Tiryoh/docker_ros2-desktop-vnc/commit/a62edc10c869a0b43e113fced701262ccf91d74e/checks
+    * snapshot
+        * [`eloquent-20200202T0756`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/eloquent-20200202T0756/images/sha256-b344d6f6dd6f6cf251701a08f0b0e39b90bb5ba7747ba3d4b46ff12dccb63d2f)
+* [`9f15f9643cc5`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/eloquent/images/sha256-9f15f9643cc5e3a5e7b40d07ea768a9625ce1140adb9da57b6f5489689885080)
+    * uploaded on 2020-01-26T02:21+00:00
+        * https://github.com/Tiryoh/docker_ros2-desktop-vnc/commit/a62edc10c869a0b43e113fced701262ccf91d74e/checks
+    * snapshot
+        * [`eloquent-20200126T0221`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/eloquent-20200126T0221/images/sha256-9f15f9643cc5e3a5e7b40d07ea768a9625ce1140adb9da57b6f5489689885080)
+* [`1d37bb6a00fb`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/eloquent/images/sha256-1d37bb6a00fb059780ead02ee2da4121c71736d3d8b2a4ac7a6a2d7acbbe490c)
+    * uploaded on 2020-01-19T02:26+00:00
+        * https://github.com/Tiryoh/docker_ros2-desktop-vnc/commit/a62edc10c869a0b43e113fced701262ccf91d74e/checks
+    * snapshot
+        * [`eloquent-20200119T0226`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/eloquent-20200119T0226/images/sha256-1d37bb6a00fb059780ead02ee2da4121c71736d3d8b2a4ac7a6a2d7acbbe490c)
+* [`ce462d746792`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/eloquent/images/sha256-ce462d7467926f26efe24f634202a4242367ac73466b38db693d2f14defb7210)
+    * uploaded on 2020-01-18T17:12+00:00
+        * https://github.com/Tiryoh/docker_ros2-desktop-vnc/commit/a62edc10c869a0b43e113fced701262ccf91d74e/checks
+    * snapshot
+        * [`eloquent-20200118T1712`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/eloquent-20200118T1712/images/sha256-ce462d7467926f26efe24f634202a4242367ac73466b38db693d2f14defb7210)
+
