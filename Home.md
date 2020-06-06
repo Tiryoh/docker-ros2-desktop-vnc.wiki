@@ -7,8 +7,8 @@ Build Log: https://github.com/Tiryoh/docker_ros2-desktop-vnc/actions?query=workf
 
 ## Build History
 
-* [Dashing Diademata](dashing)(latest)
-* [Eloquent Elusor](eloquent)
-* [Foxy Fitzroy](foxy)
+* [Dashing Diademata](dashing)(`dashing`, `latest`)
+* [Eloquent Elusor](eloquent)(`eloquent`)
+* [Foxy Fitzroy](foxy)(`foxy`)
 
 
