@@ -4,6 +4,10 @@ Docker Hub: https://hub.docker.com/r/tiryoh/ros2-desktop-vnc/
 
 Build Log: https://github.com/Tiryoh/docker_ros2-desktop-vnc/actions?query=workflow%3A%22Publish+to+Registry%22
 
+## [`foxy`](https://github.com/Tiryoh/docker_ros2-desktop-vnc/tree/master/foxy/Dockerfile)
+
+<!-- add foxy msg after this line -->
+
 ## [`latest`, `dashing`](https://github.com/Tiryoh/docker_ros2-desktop-vnc/tree/master/dashing/Dockerfile)
 
 <!-- add dashing msg after this line -->
