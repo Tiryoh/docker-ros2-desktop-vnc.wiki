@@ -8,6 +8,11 @@ Build Log
 ## [`latest`, `dashing`](https://github.com/Tiryoh/docker_ros2-desktop-vnc/tree/master/dashing/Dockerfile)
 
 <!-- add dashing msg after this line -->
+* `eee4efbc6d32`
+    * uploaded on 2020-11-29T04:43+00:00
+        * https://github.com/Tiryoh/docker-ros2-desktop-vnc/runs/1469021080
+    * snapshot
+        * [`dashing-20201129T0439`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/dashing-20201129T0439/images/sha256-eee4efbc6d324d65eeab656f3259f249f70e8678f541834551e5c501cc69e546)
 * `9190caf38b63`
     * uploaded on 2020-11-22T04:44+00:00
         * https://github.com/Tiryoh/docker-ros2-desktop-vnc/runs/1437400399
