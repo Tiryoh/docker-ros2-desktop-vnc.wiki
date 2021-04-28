@@ -1,0 +1,15 @@
+# Ubuntu LXDE + ROS 2 Foxy Fitzroy (arm64)
+
+Docker Hub: https://hub.docker.com/r/tiryoh/ros2-desktop-vnc/tags?page=1&name=foxy-arm64
+
+Build Log
+* https://github.com/Tiryoh/docker_ros2-desktop-vnc/actions?query=workflow%3A%22Publish+to+Registry%22
+
+## [`foxy`](https://github.com/Tiryoh/docker_ros2-desktop-vnc/tree/master/foxy-arm64/Dockerfile)
+
+<!-- add foxy-arm64 msg after this line -->
+* `0ff4e3d9beb4`
+    * uploaded on 2021-04-26T11:21+00:00
+        * https://github.com/Tiryoh/docker-ros2-desktop-vnc/runs/2437538992
+    * snapshot
+        * [`foxy-arm64-20210426T1121`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/foxy-arm64-20210426T1121/images/sha256-0ff4e3d9beb42f50466393dd8b98cddbfde9d008fe17c3aea67d1685d4b23a14)
