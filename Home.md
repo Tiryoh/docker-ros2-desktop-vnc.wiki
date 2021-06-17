@@ -12,7 +12,7 @@ Build Log: https://github.com/Tiryoh/docker_ros2-desktop-vnc/actions?query=workf
 * [Dashing Diademata](dashing)([`dashing`](https://hub.docker.com/r/tiryoh/ros2-desktop-vnc/tags?page=1&name=dashing), [`latest`](https://hub.docker.com/r/tiryoh/ros2-desktop-vnc/tags?page=1&name=latest))
 * [Eloquent Elusor](eloquent)([`eloquent`](https://hub.docker.com/r/tiryoh/ros2-desktop-vnc/tags?page=1&name=eloquent))
 * [Foxy Fitzroy](foxy)([`foxy`](https://hub.docker.com/r/tiryoh/ros2-desktop-vnc/tags?page=1&name=foxy))
-* [Galactic Geochelone](galactic)(`galactic`)
+* [Galactic Geochelone](galactic)([`galactic`](https://hub.docker.com/r/tiryoh/ros2-desktop-vnc/tags?page=1&name=foxy))
 
 ### arm64
 
