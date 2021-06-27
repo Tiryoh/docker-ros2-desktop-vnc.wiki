@@ -1,5 +1,10 @@
 
 <!-- add galactic msg after this line -->
+* `4f0973675bcc`
+    * uploaded on 2021-06-27T10:30+00:00
+        * https://github.com/Tiryoh/docker-ros2-desktop-vnc/runs/2924713539
+    * snapshot
+        * [`galactic-20210627T1025`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/galactic-20210627T1025/images/sha256-4f0973675bcca2655afdf673022ac02234a6c16125fde304789f9faf0f0632ba)
 * `fa9f6db73f23`
     * uploaded on 2021-06-27T04:39+00:00
         * https://github.com/Tiryoh/docker-ros2-desktop-vnc/runs/2923709604
