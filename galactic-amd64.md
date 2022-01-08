@@ -1,13 +1,13 @@
 # Ubuntu LXDE + ROS 2 Galactic Geochelone
 
-Docker Hub: https://hub.docker.com/r/tiryoh/ros2-desktop-vnc/tags?page=1&name=galactic
+Docker Hub: https://hub.docker.com/r/tiryoh/ros2-desktop-vnc/tags?page=1&name=galactic-amd64
 
 Build Log
-* https://github.com/Tiryoh/docker_ros2-desktop-vnc/actions?query=workflow%3A%22Publish+to+Registry%22
+* https://github.com/Tiryoh/docker-ros2-desktop-vnc/actions?query=workflow%3A%22Publish+to+Registry%22
 
-## [`galactic`](https://github.com/Tiryoh/docker_ros2-desktop-vnc/tree/master/galactic/Dockerfile)
+## [`galactic-amd64`](https://github.com/Tiryoh/docker-ros2-desktop-vnc/tree/master/galactic/Dockerfile)
 
-<!-- add galactic msg after this line -->
+<!-- add galactic-amd64 msg after this line -->
 * `eb9bf8c8af7c`
     * uploaded on 2022-01-02T04:42+00:00
         * https://github.com/Tiryoh/docker-ros2-desktop-vnc/runs/4682620079?check_suite_focus=true

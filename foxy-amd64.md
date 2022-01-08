@@ -1,13 +1,13 @@
 # Ubuntu LXDE + ROS 2 Foxy Fitzroy
 
-Docker Hub: https://hub.docker.com/r/tiryoh/ros2-desktop-vnc/tags?page=1&name=foxy
+Docker Hub: https://hub.docker.com/r/tiryoh/ros2-desktop-vnc/tags?page=1&name=foxy-amd64
 
 Build Log
-* https://github.com/Tiryoh/docker_ros2-desktop-vnc/actions?query=workflow%3A%22Publish+to+Registry%22
+* https://github.com/Tiryoh/docker-ros2-desktop-vnc/actions?query=workflow%3A%22Publish+to+Registry%22
 
-## [`foxy`](https://github.com/Tiryoh/docker_ros2-desktop-vnc/tree/master/foxy/Dockerfile)
+## [`latest`, `foxy-amd64`](https://github.com/Tiryoh/docker-ros2-desktop-vnc/tree/master/foxy/Dockerfile)
 
-<!-- add foxy msg after this line -->
+<!-- add foxy-amd64 msg after this line -->
 * `c08865e4f83f`
     * uploaded on 2022-01-02T04:35+00:00
         * https://github.com/Tiryoh/docker-ros2-desktop-vnc/runs/4682620041?check_suite_focus=true
@@ -385,77 +385,77 @@ Build Log
         * [`foxy-20200908T0131`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/foxy-20200908T0131/images/sha256-12048ced9e54c46f855a6990a6d3c1f1c84ebbb683fb3fbcf855b99924d87e29)
 * `1b8e3b7fb4b6`
     * uploaded on 2020-08-30T02:29+00:00
-        * https://github.com/Tiryoh/docker_ros2-desktop-vnc/runs/1046580536
+        * https://github.com/Tiryoh/docker-ros2-desktop-vnc/runs/1046580536
     * snapshot
         * [`foxy-20200830T0229`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/foxy-20200830T0229/images/sha256-1b8e3b7fb4b6371980123915a4617cab1cb145dafd14c1ef2f1cc365652d7ac4)
 * `a1c551fcca0a`
     * uploaded on 2020-08-28T01:21+00:00
-        * https://github.com/Tiryoh/docker_ros2-desktop-vnc/runs/1039381455
+        * https://github.com/Tiryoh/docker-ros2-desktop-vnc/runs/1039381455
     * snapshot
         * [`foxy-20200828T0121`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/foxy-20200828T0121/images/sha256-a1c551fcca0ab2478f05556abc38c0d5a8c72bd91132542eb7ddeed80f7672e1)
 * `0f4b5e1affb6`
     * uploaded on 2020-08-16T02:27+00:00
-        * https://github.com/Tiryoh/docker_ros2-desktop-vnc/runs/989477099
+        * https://github.com/Tiryoh/docker-ros2-desktop-vnc/runs/989477099
     * snapshot
         * [`foxy-20200816T0227`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/foxy-20200816T0227/images/sha256-0f4b5e1affb6eeab89ff941d41e8e24eccc4069313ab23cd7c8ae9badd6a8faa)
 * `7a20c980b1c5`
     * uploaded on 2020-08-10T10:23+00:00
-        * https://github.com/Tiryoh/docker_ros2-desktop-vnc/runs/966171941
+        * https://github.com/Tiryoh/docker-ros2-desktop-vnc/runs/966171941
     * snapshot
         * [`foxy-20200810T1023`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/foxy-20200810T1023/images/sha256-7a20c980b1c514e47c86f21bb5d7c5e38c8bc6113948d5e19e659d51589d09ef)
 * `606ab4701278`
     * uploaded on 2020-08-09T02:26+00:00
-        * https://github.com/Tiryoh/docker_ros2-desktop-vnc/runs/962791110
+        * https://github.com/Tiryoh/docker-ros2-desktop-vnc/runs/962791110
     * snapshot
         * [`foxy-20200809T0226`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/foxy-20200809T0226/images/sha256-606ab47012780a1dcb541c6bbeac9b9a7dfef879fab65b9302abd4f11fe5d13f)
 * `2899605769a5`
     * uploaded on 2020-08-02T02:35+00:00
-        * https://github.com/Tiryoh/docker_ros2-desktop-vnc/runs/936596836
+        * https://github.com/Tiryoh/docker-ros2-desktop-vnc/runs/936596836
     * snapshot
         * [`foxy-20200802T0235`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/foxy-20200802T0235/images/sha256-2899605769a5e256faa6a5b6c462381f67257f648d28d1be41c2fed130b3c8bb)
 * `56bd01527c41`
     * uploaded on 2020-07-26T02:25+00:00
-        * https://github.com/Tiryoh/docker_ros2-desktop-vnc/runs/910846332
+        * https://github.com/Tiryoh/docker-ros2-desktop-vnc/runs/910846332
     * snapshot
         * [`foxy-20200726T0225`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/foxy-20200726T0225/images/sha256-56bd01527c41e7da802a211c0a4fd7f83488fe6a7c2eca0d764cb9108d5c88a6)
 * `3b6886491386`
     * uploaded on 2020-07-19T02:26+00:00
-        * https://github.com/Tiryoh/docker_ros2-desktop-vnc/runs/886069321
+        * https://github.com/Tiryoh/docker-ros2-desktop-vnc/runs/886069321
     * snapshot
         * [`foxy-20200719T0226`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/foxy-20200719T0226/images/sha256-3b6886491386938b4c6ec2ab688543954fb7fafb802b752edf20ccf959a1f7a7)
 * `fd48afc8e21f`
     * uploaded on 2020-07-12T02:28+00:00
-        * https://github.com/Tiryoh/docker_ros2-desktop-vnc/runs/861948692
+        * https://github.com/Tiryoh/docker-ros2-desktop-vnc/runs/861948692
     * snapshot
         * [`foxy-20200712T0228`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/foxy-20200712T0228/images/sha256-fd48afc8e21f287e6d9eef1fa7df6f8de09f8bf12a45764f36c9024f962a3990)
 * `0788e77ed9d8`
     * uploaded on 2020-07-05T02:34+00:00
-        * https://github.com/Tiryoh/docker_ros2-desktop-vnc/runs/837871470
+        * https://github.com/Tiryoh/docker-ros2-desktop-vnc/runs/837871470
     * snapshot
         * [`foxy-20200705T0233`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/foxy-20200705T0233/images/sha256-0788e77ed9d8e2cf217f1857b51dccf5e8fd3f3c1d64914c93bb66d126ef0dfd)
 * `bdfff0838c96`
     * uploaded on 2020-06-28T02:29+00:00
-        * https://github.com/Tiryoh/docker_ros2-desktop-vnc/runs/815042529
+        * https://github.com/Tiryoh/docker-ros2-desktop-vnc/runs/815042529
     * snapshot
         * [`foxy-20200628T0229`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/foxy-20200628T0229/images/sha256-bdfff0838c9664898e54ab9ee2877c720b61bc83db57c20c53dab87a70c0deed)
 * `8f87fb2c234d`
     * uploaded on 2020-06-21T02:29+00:00
-        * https://github.com/Tiryoh/docker_ros2-desktop-vnc/runs/791808301
+        * https://github.com/Tiryoh/docker-ros2-desktop-vnc/runs/791808301
     * snapshot
         * [`foxy-20200621T0229`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/foxy-20200621T0229/images/sha256-8f87fb2c234d294c6267a725b970415911dc28b2df5a65b5f2acbe8f4b5bf05a)
 * `83d233c92415`
     * uploaded on 2020-06-14T02:22+00:00
-        * https://github.com/Tiryoh/docker_ros2-desktop-vnc/runs/769169729
+        * https://github.com/Tiryoh/docker-ros2-desktop-vnc/runs/769169729
     * snapshot
         * [`foxy-20200614T0222`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/foxy-20200614T0222/images/sha256-83d233c92415c8002ac6347aac60378a6404eafd06db9075ab7df9a106a3e742)
 * `c990abe84c62`
     * uploaded on 2020-06-07T07:27+00:00
-        * https://github.com/Tiryoh/docker_ros2-desktop-vnc/runs/746648690
+        * https://github.com/Tiryoh/docker-ros2-desktop-vnc/runs/746648690
     * snapshot
         * [`foxy-20200607T0727`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/foxy-20200607T0727/images/sha256-c990abe84c62167fcc5f09d72ae62edf8230a41ef33e729e623cfd668aae3924)
 * `29074e1af721`
     * uploaded on 2020-06-06T15:13+00:00
-        * https://github.com/Tiryoh/docker_ros2-desktop-vnc/runs/745326748
+        * https://github.com/Tiryoh/docker-ros2-desktop-vnc/runs/745326748
     * snapshot
         * [`foxy-20200606T1513`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/foxy-20200606T1513/images/sha256-29074e1af7212e49d563be832a427d54c461650b251f1e68ad92545e22adf8ab)
 

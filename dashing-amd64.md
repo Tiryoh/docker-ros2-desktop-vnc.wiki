@@ -5,9 +5,9 @@ Docker Hub: https://hub.docker.com/r/tiryoh/ros2-desktop-vnc/tags?page=1&name=da
 Build Log
 * https://github.com/Tiryoh/docker_ros2-desktop-vnc/actions?query=workflow%3A%22Publish+to+Registry%22
 
-## [`latest`, `dashing`](https://github.com/Tiryoh/docker_ros2-desktop-vnc/tree/master/dashing/Dockerfile)
+## [`dashing`](https://github.com/Tiryoh/docker_ros2-desktop-vnc/tree/master/dashing/Dockerfile)
 
-<!-- add dashing msg after this line -->
+<!-- add dashing-amd64 msg after this line -->
 * `df7652c525d1`
     * uploaded on 2021-06-27T04:40+00:00
         * https://github.com/Tiryoh/docker-ros2-desktop-vnc/runs/2923709536

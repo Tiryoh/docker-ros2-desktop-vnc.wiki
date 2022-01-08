@@ -7,7 +7,7 @@ Build Log
 
 ## [`eloquent`](https://github.com/Tiryoh/docker_ros2-desktop-vnc/tree/master/eloquent/Dockerfile)
 
-<!-- add eloquent msg after this line -->
+<!-- add eloquent-amd64 msg after this line -->
 * `bc5dda877af4`
     * uploaded on 2020-12-27T04:55+00:00
         * https://github.com/Tiryoh/docker-ros2-desktop-vnc/runs/1612950416
