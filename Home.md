@@ -9,14 +9,14 @@ Build Log: https://github.com/Tiryoh/docker_ros2-desktop-vnc/actions?query=workf
 
 ### amd64
 
-* [Dashing Diademata](dashing)([`dashing`](https://hub.docker.com/r/tiryoh/ros2-desktop-vnc/tags?page=1&name=dashing), [`latest`](https://hub.docker.com/r/tiryoh/ros2-desktop-vnc/tags?page=1&name=latest))
-* [Eloquent Elusor](eloquent)([`eloquent`](https://hub.docker.com/r/tiryoh/ros2-desktop-vnc/tags?page=1&name=eloquent))
-* [Foxy Fitzroy](foxy)([`foxy`](https://hub.docker.com/r/tiryoh/ros2-desktop-vnc/tags?page=1&name=foxy))
-* [Galactic Geochelone](galactic)([`galactic`](https://hub.docker.com/r/tiryoh/ros2-desktop-vnc/tags?page=1&name=foxy))
+* [Dashing Diademata](dashing-amd64)([`dashing`](https://hub.docker.com/r/tiryoh/ros2-desktop-vnc/tags?page=1&name=dashing)
+* [Eloquent Elusor](eloquent-amd64)([`eloquent`](https://hub.docker.com/r/tiryoh/ros2-desktop-vnc/tags?page=1&name=eloquent))
+* [Foxy Fitzroy](foxy-amd64)([`foxy`](https://hub.docker.com/r/tiryoh/ros2-desktop-vnc/tags?page=1&name=foxy)), [`latest`](https://hub.docker.com/r/tiryoh/ros2-desktop-vnc/tags?page=1&name=latest))
+* [Galactic Geochelone](galactic-amd64)([`galactic`](https://hub.docker.com/r/tiryoh/ros2-desktop-vnc/tags?page=1&name=foxy))
 
 ### arm64
 
 * [Dashing Diademata](dashing-arm64)([`dashing-arm64`](https://hub.docker.com/r/tiryoh/ros2-desktop-vnc/tags?page=1&name=dashing-arm64))
-* [Foxy Fitzroy](foxy-arm64)([`foxy-arm64`](https://hub.docker.com/r/tiryoh/ros2-desktop-vnc/tags?page=1&name=foxy-arm64))
+* [Foxy Fitzroy](foxy-arm64)([`foxy-arm64`](https://hub.docker.com/r/tiryoh/ros2-desktop-vnc/tags?page=1&name=foxy-arm64)), [`latest`](https://hub.docker.com/r/tiryoh/ros2-desktop-vnc/tags?page=1&name=latest))
 * [Galactic Geochelone](galactic-arm64)([`galactic-arm64`](https://hub.docker.com/r/tiryoh/ros2-desktop-vnc/tags?page=1&name=galactic-arm64))
 
