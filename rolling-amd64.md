@@ -7,7 +7,7 @@ Build Log
 
 ## [`rolling-amd64`](https://github.com/Tiryoh/docker-ros2-desktop-vnc/tree/master/rolling/Dockerfile)
 
-<!-- add rolling msg after this line -->
+<!-- add rolling-amd64 msg after this line -->
 * `96bfe4f2ed47`
     * uploaded on 2022-03-07T01:50+00:00
         * https://github.com/Tiryoh/docker-ros2-desktop-vnc/runs/5441976435?check_suite_focus=true
