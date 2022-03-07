@@ -8,6 +8,11 @@ Build Log
 ## [`rolling-arm64`](https://github.com/Tiryoh/docker-ros2-desktop-vnc/tree/master/rolling-arm64/Dockerfile)
 
 <!-- add rolling-arm64 msg after this line -->
+* `86eca4bb3bbd`
+    * uploaded on 2022-03-07T15:50+00:00
+        * https://github.com/Tiryoh/docker-ros2-desktop-vnc/runs/5450412431?check_suite_focus=true
+    * snapshot
+        * [`rolling-arm64-20220307T1545`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/rolling-arm64-20220307T1545/images/sha256-86eca4bb3bbd49c87e0677552cef7a8e684a57ca9bfde7c2d54b21b6fc1d7d1c)
 * `320f01424c1a`
     * uploaded on 2022-03-07T01:47+00:00
         * https://github.com/Tiryoh/docker-ros2-desktop-vnc/runs/5441976466?check_suite_focus=true
