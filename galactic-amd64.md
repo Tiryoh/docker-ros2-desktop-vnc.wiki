@@ -8,6 +8,11 @@ Build Log
 ## [`galactic-amd64`](https://github.com/Tiryoh/docker-ros2-desktop-vnc/tree/master/galactic/Dockerfile)
 
 <!-- add galactic-amd64 msg after this line -->
+* `d8f7de8ede6b`
+    * uploaded on 2022-07-03T15:28+00:00
+        * https://github.com/Tiryoh/docker-ros2-desktop-vnc/runs/7169534952?check_suite_focus=true
+    * snapshot
+        * [`galactic-amd64-20220703T1523`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/galactic-amd64-20220703T1523/images/sha256-d8f7de8ede6bcd8f771abd43cce777295fbf8c52cdeeff734b053654bbf58f74)
 * `3f564fc0fa7e`
     * uploaded on 2022-07-03T15:17+00:00
         * https://github.com/Tiryoh/docker-ros2-desktop-vnc/runs/7169524425?check_suite_focus=true
