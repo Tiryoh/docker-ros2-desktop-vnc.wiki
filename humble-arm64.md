@@ -8,6 +8,11 @@ Build Log
 ## [`humble-arm64`](https://github.com/Tiryoh/docker-ros2-desktop-vnc/tree/master/humble/Dockerfile)
 
 <!-- add humble-arm64 msg after this line -->
+* `43de4f793a9d`
+    * uploaded on 2022-10-02T05:08+00:00
+        * https://github.com/Tiryoh/docker-ros2-desktop-vnc/actions/runs/3167310985/jobs/5157711686
+    * snapshot
+        * [`humble-arm64-20221002T0503`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/humble-arm64-20221002T0503/images/sha256-43de4f793a9d2a11926df69589d68d21e83791f7c0ad9e8dcb37393dcfb34b28)
 * `b1d8395d1b5a`
     * uploaded on 2022-09-25T04:57+00:00
         * https://github.com/Tiryoh/docker-ros2-desktop-vnc/actions/runs/3120887470/jobs/5061820233
