@@ -8,6 +8,11 @@ Build Log
 ## [`foxy-arm64`](https://github.com/Tiryoh/docker_ros2-desktop-vnc/tree/master/foxy-arm64/Dockerfile)
 
 <!-- add foxy-arm64 msg after this line -->
+* `e4cbe0716106`
+    * uploaded on 2023-08-19T15:44+00:00
+        * https://github.com/Tiryoh/docker-ros2-desktop-vnc/actions/runs/5911927050/job/16034842818
+    * snapshot
+        * [`foxy-arm64-20230819T1536`](https://hub.docker.com/layers/tiryoh/ros2-desktop-vnc/foxy-arm64-20230819T1536/images/sha256-e4cbe0716106484b04d67bb58ac77798fa7482f2d5c29685a225ec9d66d51704)
 * `bbc9c3537c40`
     * uploaded on 2023-08-13T05:11+00:00
         * https://github.com/Tiryoh/docker-ros2-desktop-vnc/actions/runs/5845250068/job/15849163009
