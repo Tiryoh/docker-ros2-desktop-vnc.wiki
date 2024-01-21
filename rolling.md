@@ -8,6 +8,11 @@ Build Log
 ## [`rolling`](https://github.com/Tiryoh/docker-ros2-desktop-vnc/tree/master/rolling/Dockerfile)
 
 <!-- add rolling msg after this line -->
+* `242cbcf5faae`
+    * uploaded on 2024-01-21T05:03+00:00
+        * https://github.com/Tiryoh/docker-ros2-desktop-vnc/actions/runs/7598900677/job/20695370150
+    * snapshot
+        * [`rolling-20240121T0`](https://hub.docker.com/r/tiryoh/ros2-desktop-vnc/tags?page=1&name=rolling-20240121T0)
 * `de7eeeabfe8a`
     * uploaded on 2024-01-14T05:04+00:00
         * https://github.com/Tiryoh/docker-ros2-desktop-vnc/actions/runs/7516883128/job/20462449996
