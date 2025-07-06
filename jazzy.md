@@ -8,6 +8,13 @@ Build Log
 ## [`jazzy`](https://github.com/Tiryoh/docker-ros2-desktop-vnc/tree/master/jazzy/Dockerfile)
 
 <!-- add jazzy msg after this line -->
+* `75d9f325b5dd`
+    * uploaded on 2025-07-06T05:18+00:00
+        * https://github.com/Tiryoh/docker-ros2-desktop-vnc/actions/runs/16095208297/job/45417202112
+    * snapshot
+        * [`jazzy-20250706T0
+jazzy-20250706T0`](https://hub.docker.com/r/tiryoh/ros2-desktop-vnc/tags?page=1&name=jazzy-20250706T0
+jazzy-20250706T0)
 * `1a9b19f1fa0a`
     * uploaded on 2025-06-29T05:19+00:00
         * https://github.com/Tiryoh/docker-ros2-desktop-vnc/actions/runs/15951443242/job/44992066240
