@@ -12,9 +12,7 @@ Build Log
     * uploaded on 2025-08-03T05:28+00:00
         * https://github.com/Tiryoh/docker-ros2-desktop-vnc/actions/runs/16701132567/job/47272438627
     * snapshot
-        * [`humble-20250803T0
-humble-20250803T0`](https://hub.docker.com/r/tiryoh/ros2-desktop-vnc/tags?page=1&name=humble-20250803T0
-humble-20250803T0)
+        * [`humble-20250803T0`](https://hub.docker.com/r/tiryoh/ros2-desktop-vnc/tags?page=1&name=humble-20250803T0)
 * `63646adec258`
     * uploaded on 2025-07-27T05:30+00:00
         * https://github.com/Tiryoh/docker-ros2-desktop-vnc/actions/runs/16547235606/job/46796909868
