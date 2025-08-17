@@ -8,6 +8,11 @@ Build Log
 ## [`kilted`](https://github.com/Tiryoh/docker-ros2-desktop-vnc/tree/master/kilted/Dockerfile)
 
 <!-- add kilted msg after this line -->
+* `2c14d674132a`
+    * uploaded on 2025-08-17T09:54+00:00
+        * https://github.com/Tiryoh/docker-ros2-desktop-vnc/actions/runs/17019086082/job/48245601139
+    * snapshot
+        * [`kilted-20250817T0859`](https://github.com/Tiryoh/docker-ros2-desktop-vnc/pkgs/container/ros2-desktop-vnc/488898677?tag=kilted-20250817T0859)
 * `e8c175210693`
     * uploaded on 2025-08-17T05:20+00:00
         * https://github.com/Tiryoh/docker-ros2-desktop-vnc/actions/runs/17016642342/job/48240194827
