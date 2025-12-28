@@ -8,6 +8,11 @@ Build Log
 ## [`iron`](https://github.com/Tiryoh/docker-ros2-desktop-vnc/tree/master/iron/Dockerfile)
 
 <!-- add iron msg after this line -->
+* `95c579f3da5e`
+    * uploaded on 2025-12-28T05:27+00:00
+        * https://github.com/Tiryoh/docker-ros2-desktop-vnc/actions/runs/20548823115/job/59023539817
+    * snapshot
+        * [`iron-20251228T0430`](https://github.com/Tiryoh/docker-ros2-desktop-vnc/pkgs/container/ros2-desktop-vnc/624176499?tag=iron-20251228T0430)
 * `a87b6cb14275`
     * uploaded on 2025-12-21T05:21+00:00
         * https://github.com/Tiryoh/docker-ros2-desktop-vnc/actions/runs/20404601746/job/58632525582
