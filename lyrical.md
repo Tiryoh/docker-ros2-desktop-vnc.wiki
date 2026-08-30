@@ -8,6 +8,11 @@ Build Log
 ## [`lyrical`](https://github.com/Tiryoh/docker-ros2-desktop-vnc/tree/master/lyrical/Dockerfile)
 
 <!-- add lyrical msg after this line -->
+* `e583c3e8f688`
+    * uploaded on 2026-08-30T11:03+00:00
+        * https://github.com/Tiryoh/docker-ros2-desktop-vnc/actions/runs/33305124419/job/99240181137
+    * snapshot
+        * [`lyrical-20260830T0954`](https://github.com/Tiryoh/docker-ros2-desktop-vnc/pkgs/container/ros2-desktop-vnc/1187735292?tag=lyrical-20260830T0954)
 * `db3d8390df07`
     * uploaded on 2026-08-23T06:02+00:00
         * https://github.com/Tiryoh/docker-ros2-desktop-vnc/actions/runs/32618621649/job/97143242712
